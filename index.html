@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANDIJON PHARMACY — Zamonaviy Onlayn Dorixona</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Loading Animation -->
+  <div id="pageLoader" class="page-loader">
+    <div class="loader-content">
+      <div class="loader-cross">
+        <i class="fa-solid fa-plus"></i>
+      </div>
+      <p>ANDIJON PHARMACY yuklanmoqda...</p>
+    </div>
+  </div>
+
+  <!-- Demo Disclaimer Top Bar -->
+  <div class="top-notice">
+    <div class="container top-notice-inner">
+      <span><i class="fa-solid fa-circle-info"></i> Diqqat: Ushbu veb-sayt demo loyiha bo‘lib, barcha narxlar, qoldiqlar va aloqa ma’lumotlari namunaviy tarzda keltirilgan.</span>
+      <span class="top-hours"><i class="fa-regular fa-clock"></i> Ish vaqti: 08:00 – 22:00</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">
+        <div class="logo-icon"><i class="fa-solid fa-staff-snake"></i></div>
+        <div class="logo-text">
+          <span class="logo-title">ANDIJON</span>
+          <span class="logo-subtitle">PHARMACY</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Bosh sahifa</a>
+        <a href="#catalog" class="nav-link">Dorilar</a>
+        <a href="#categories" class="nav-link">Kategoriyalar</a>
+        <a href="#about" class="nav-link">Biz haqimizda</a>
+        <a href="#contact" class="nav-link">Aloqa</a>
+      </nav>
+
+      <div class="header-search">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input type="text" id="headerSearchInput" placeholder="Dori nomini yozing (masalan: Paratsetamol)..." autocomplete="off" />
+        <button type="button" id="clearSearchBtn" class="clear-search-btn hidden" title="Tozalash">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="themeToggleBtn" title="Tungi / Kunduzgi rejim" aria-label="Rejimni o'zgartirish">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
+        </button>
+
+        <button type="button" class="icon-btn" id="openFavoritesBtn" title="Sevimlilar" aria-label="Sevimlilar">
+          <i class="fa-regular fa-heart"></i>
+          <span class="badge" id="favoritesBadge">0</span>
+        </button>
+
+        <button type="button" class="icon-btn cart-trigger" id="openCartBtn" title="Savat" aria-label="Savat">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge" id="cartBadge">0</span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Menyu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Medical Safety Warning Banner -->
+  <div class="safety-strip">
+    <div class="container safety-strip-inner">
+      <i class="fa-solid fa-triangle-exclamation"></i>
+      <p><strong>Muhim eslatma:</strong> Dori vositalarini shifokor yoki farmatsevt tavsiyasisiz o‘zboshimchalik bilan qo‘llamang. Retsept asosida beriladigan dorilar va antibiotiklar onlayn sotilmaydi — faqat dorixonada shifokor retsepti bilan taqdim etiladi.</p>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Banner -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-pill">
+            <span class="pulse-dot"></span> Andijon shahri bo‘ylab tezkor yetkazib berish
+          </div>
+          <h1>Andijon Pharmacy — Sog‘ligingiz biz uchun muhim!</h1>
+          <p class="hero-desc">Kerakli dorilarni oson toping va qulay buyurtma bering. Sertifikatlangan dori vositalari, vitaminlar va tibbiy buyumlar bir joyda.</p>
+          <div class="hero-buttons">
+            <a href="#catalog" class="btn btn-primary btn-lg">
+              <span>Xarid qilish</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#categories" class="btn btn-outline btn-lg">
+              <span>Kategoriyalarni ko‘rish</span>
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>Sertifikatlangan mahsulotlar</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>30-45 daq</strong>
+              <span>Andijon bo‘ylab yetkazish</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>08:00 – 22:00</strong>
+              <span>Har kuni xizmatdamiz</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <div class="hero-image-card">
+            <img
+              src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=1000&q=80"
+              alt="Andijon Pharmacy dorixona va farmatsevt"
+              class="hero-img fallback-img"
+              data-fallback="https://images.pexels.com/photos/4021775/pexels-photo-4021775.jpeg?auto=compress&cs=tinysrgb&w=1000"
+            />
+            <div class="floating-card floating-card-1">
+              <div class="fc-icon"><i class="fa-solid fa-shield-heart"></i></div>
+              <div>
+                <strong>Sifat kafolati</strong>
+                <span>Harorat nazoratida saqlanadi</span>
+              </div>
+            </div>
+            <div class="floating-card floating-card-2">
+              <div class="fc-icon"><i class="fa-solid fa-user-doctor"></i></div>
+              <div>
+                <strong>Farmatsevt maslahati</strong>
+                <span>Bepul onlayn yordam</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="section categories-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">Bo‘limlar</span>
+            <h2>Dori kategoriyalari</h2>
+          </div>
+          <button type="button" class="btn btn-soft" id="resetCategoryBtn">
+            <i class="fa-solid fa-border-all"></i> Barcha kategoriyalar
+          </button>
+        </div>
+
+        <div class="categories-grid" id="categoriesGrid">
+          <!-- Categories rendered dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="catalog" class="section catalog-section">
+      <div class="container">
+        <div class="catalog-top">
+          <div>
+            <span class="section-tag">Katalog (Demo ma’lumotlar)</span>
+            <h2>Dorilar va tibbiy mahsulotlar</h2>
+          </div>
+          <p class="catalog-demo-note">
+            <i class="fa-solid fa-circle-exclamation"></i> Narxlar va mavjudlik holati demo ma’lumotlar sifatida ko‘rsatilgan.
+          </p>
+        </div>
+
+        <!-- Filter & Sort Controls -->
+        <div class="controls-bar">
+          <div class="search-box-inline">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="catalogSearchInput" placeholder="Dori nomi yoki ta’siri bo‘yicha qidirish..." />
+          </div>
+
+          <div class="filter-group">
+            <select id="categoryFilterSelect" aria-label="Kategoriya bo‘yicha filtrlash">
+              <option value="all">Barcha kategoriyalar</option>
+            </select>
+
+            <select id="sortSelect" aria-label="Saralash">
+              <option value="popular">Saralash: Mashhur mahsulotlar</option>
+              <option value="price-asc">Eng arzon mahsulotlar</option>
+              <option value="price-desc">Eng qimmat mahsulotlar</option>
+              <option value="name-asc">Nomi bo‘yicha (A–Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Active Filter Info -->
+        <div class="active-filters-bar" id="activeFiltersBar">
+          <span id="resultsCountText">Jami 24 ta mahsulot ko‘rsatilmoqda</span>
+          <button type="button" id="clearAllFiltersBtn" class="link-btn hidden">Filtrlarni tozalash</button>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid" id="productsGrid">
+          <!-- Products rendered dynamically by JS -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state hidden" id="emptyCatalogState">
+          <div class="empty-icon"><i class="fa-solid fa-pills"></i></div>
+          <h3>Hech qanday dori topilmadi</h3>
+          <p>Qidiruv so‘zini o‘zgartirib ko‘ring yoki barcha kategoriyalarni tanlang.</p>
+          <button type="button" class="btn btn-primary" id="emptyResetBtn">Barcha dorilarni ko‘rsatish</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Safety Banner Section -->
+    <section class="section safety-banner-section">
+      <div class="container">
+        <div class="safety-card">
+          <div class="safety-card-icon">
+            <i class="fa-solid fa-file-prescription"></i>
+          </div>
+          <div class="safety-card-text">
+            <h3>Retseptli dorilar va antibiotiklar xavfsizligi</h3>
+            <p>O‘zbekiston Respublikasi sog‘liqni saqlash qoidalariga muvofiq, antibiotiklar va kuchli ta’sir etuvchi retseptli dorilar savat orqali cheklovsiz sotilmaydi. Bunday dorilarni faqat shifokor retsepti asosida <strong>ANDIJON PHARMACY</strong> dorixonasiga tashrif buyurib xarid qilishingiz mumkin.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Contact Section -->
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div class="about-info">
+          <span class="section-tag">Biz haqimizda</span>
+          <h2>ANDIJON PHARMACY — Ishonchli salomatlik hamkoringiz</h2>
+          <p>Biz Andijon shahri aholisi va mehmonlariga sifatli, tekshirilgan va xalqaro standartlarga javob beruvchi dori vositalari, vitaminlar hamda tibbiy buyumlarni qulay tarzda yetkazib berishni maqsad qilganmiz.</p>
+
+          <div class="info-cards" id="contact">
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <h4>Manzil (Namunaviy)</h4>
+                <p>Andijon shahri, O‘zbekiston (Demo manzil)</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-phone-volume"></i></div>
+              <div>
+                <h4>Telefon raqam (Namunaviy)</h4>
+                <p><a href="tel:+998900000000">+998 90 000 00 00</a></p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-regular fa-clock"></i></div>
+              <div>
+                <h4>Ish vaqti</h4>
+                <p>Har kuni: 08:00 – 22:00 (Dam olish kunlarisiz)</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-brands fa-telegram"></i></div>
+              <div>
+                <h4>Telegram aloqa (Demo)</h4>
+                <p><a href="https://t.me/" target="_blank" rel="noopener noreferrer">@andijon_pharmacy_demo</a></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-cta-buttons">
+            <a href="tel:+998900000000" class="btn btn-primary">
+              <i class="fa-solid fa-phone"></i> Qo‘ng‘iroq qilish
+            </a>
+            <a href="https://t.me/" target="_blank" rel="noopener noreferrer" class="btn btn-telegram">
+              <i class="fa-brands fa-telegram"></i> Telegram orqali yozish
+            </a>
+          </div>
+        </div>
+
+        <div class="map-wrapper">
+          <div class="map-header">
+            <span><i class="fa-solid fa-map-location-dot"></i> Andijon shahri xaritasi (Demo joylashuv)</span>
+          </div>
+          <iframe
+            title="Andijon shahri xaritasi"
+            src="https://www.google.com/maps?q=Andijan,Uzbekistan&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo footer-logo">
+          <div class="logo-icon"><i class="fa-solid fa-staff-snake"></i></div>
+          <div class="logo-text">
+            <span class="logo-title">ANDIJON</span>
+            <span class="logo-subtitle">PHARMACY</span>
+          </div>
+        </a>
+        <p>Andijon shahridagi zamonaviy onlayn dorixona platformasi. Sog‘ligingiz va xavfsizligingiz biz uchun birinchi o‘rinda.</p>
+        <p class="footer-disclaimer">Ushbu sayt o‘quv va namoyish (demo) maqsadida yaratilgan. Haqiqiy tibbiy maslahat uchun shifokorga murojaat qiling.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Tezkor havolalar</h4>
+        <ul>
+          <li><a href="#home">Bosh sahifa</a></li>
+          <li><a href="#catalog">Dorilar katalogi</a></li>
+          <li><a href="#categories">Kategoriyalar</a></li>
+          <li><a href="#about">Biz haqimizda</a></li>
+          <li><a href="#contact">Aloqa</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Ommabop kategoriyalar</h4>
+        <ul>
+          <li><a href="#catalog" data-footer-cat="Og‘riq qoldiruvchi dorilar">Og‘riq qoldiruvchi dorilar</a></li>
+          <li><a href="#catalog" data-footer-cat="Shamollash va grippga qarshi">Shamollash va grippga qarshi</a></li>
+          <li><a href="#catalog" data-footer-cat="Vitaminlar">Vitaminlar</a></li>
+          <li><a href="#catalog" data-footer-cat="Bolalar uchun dorilar">Bolalar uchun dorilar</a></li>
+          <li><a href="#catalog" data-footer-cat="Birinchi yordam vositalari">Birinchi yordam vositalari</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Aloqa ma’lumotlari</h4>
+        <ul class="footer-contact-list">
+          <li><i class="fa-solid fa-location-dot"></i> Andijon shahri, O‘zbekiston (namunaviy)</li>
+          <li><i class="fa-solid fa-phone"></i> +998 90 000 00 00 (namunaviy)</li>
+          <li><i class="fa-regular fa-clock"></i> 08:00 – 22:00</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 ANDIJON PHARMACY (Demo loyiha). Barcha huquqlar himoyalangan.</p>
+        <p>Dorilarni shifokor tavsiyasisiz ishlatmang!</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick Contact & Back to Top -->
+  <div class="floating-actions">
+    <a href="https://t.me/" target="_blank" rel="noopener noreferrer" class="fab-btn fab-telegram" title="Telegram orqali bog‘lanish" aria-label="Telegram">
+      <i class="fa-brands fa-telegram"></i>
+    </a>
+    <a href="tel:+998900000000" class="fab-btn fab-phone" title="Qo‘ng‘iroq qilish" aria-label="Telefon">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+    <button type="button" class="fab-btn fab-top hidden" id="backToTopBtn" title="Yuqoriga qaytish" aria-label="Yuqoriga qaytish">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Mobil navigatsiya">
+    <a href="#home" class="mobile-nav-item active" data-mob-nav="home">
+      <i class="fa-solid fa-house"></i>
+      <span>Asosiy</span>
+    </a>
+    <a href="#categories" class="mobile-nav-item" data-mob-nav="categories">
+      <i class="fa-solid fa-table-cells-large"></i>
+      <span>Katalog</span>
+    </a>
+    <button type="button" class="mobile-nav-item" id="mobFavoritesBtn">
+      <div class="mob-icon-wrap">
+        <i class="fa-regular fa-heart"></i>
+        <span class="mob-badge" id="mobFavBadge">0</span>
+      </div>
+      <span>Sevimli</span>
+    </button>
+    <button type="button" class="mobile-nav-item" id="mobCartBtn">
+      <div class="mob-icon-wrap">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="mob-badge" id="mobCartBadge">0</span>
+      </div>
+      <span>Savat</span>
+    </button>
+    <a href="#contact" class="mobile-nav-item" data-mob-nav="contact">
+      <i class="fa-solid fa-phone-volume"></i>
+      <span>Aloqa</span>
+    </a>
+  </nav>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-overlay" id="cartOverlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Savat oynasi">
+    <div class="drawer-header">
+      <h3><i class="fa-solid fa-bag-shopping"></i> Savatingiz</h3>
+      <button type="button" class="close-drawer-btn" id="closeCartBtn" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer">
+      <!-- Cart items rendered dynamically -->
+    </div>
+
+    <div class="drawer-footer" id="cartFooter">
+      <div class="cart-summary-row">
+        <span>Mahsulotlar soni:</span>
+        <strong id="cartTotalCount">0 dona</strong>
+      </div>
+      <div class="cart-summary-row">
+        <span>Yetkazib berish (Andijon):</span>
+        <strong class="free-delivery">Bepul (Demo)</strong>
+      </div>
+      <div class="cart-summary-total">
+        <span>Umumiy summa:</span>
+        <strong id="cartTotalPrice">0 so‘m</strong>
+      </div>
+      <button type="button" class="btn btn-primary btn-block" id="proceedCheckoutBtn">
+        <span>Buyurtma berish</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Favorites Drawer -->
+  <div class="drawer-overlay" id="favoritesOverlay"></div>
+  <aside class="drawer" id="favoritesDrawer" aria-label="Sevimlilar oynasi">
+    <div class="drawer-header">
+      <h3><i class="fa-solid fa-heart text-danger"></i> Sevimli dorilar</h3>
+      <button type="button" class="close-drawer-btn" id="closeFavoritesBtn" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="favoritesItemsContainer">
+      <!-- Favorites rendered dynamically -->
+    </div>
+  </aside>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="productModalBackdrop">
+    <div class="modal product-modal" role="dialog" aria-modal="true" aria-labelledby="modalProductTitle">
+      <button type="button" class="modal-close-btn" id="closeProductModalBtn" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="product-modal-content" id="productModalContent">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal-backdrop" id="checkoutModalBackdrop">
+    <div class="modal checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutModalTitle">
+      <button type="button" class="modal-close-btn" id="closeCheckoutModalBtn" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-header-box">
+        <span class="demo-pill">DEMO REJIM</span>
+        <h3 id="checkoutModalTitle">Buyurtmani rasmiylashtirish</h3>
+        <p>Ma’lumotlaringizni kiriting. Ushbu buyurtma demo rejimda ishlaydi va haqiqiy serverga yuborilmaydi.</p>
+      </div>
+
+      <form id="checkoutForm" class="checkout-form">
+        <div class="form-group">
+          <label for="customerName">Ism va familiya *</label>
+          <input type="text" id="customerName" required placeholder="Masalan: Sardor Karimov" />
+        </div>
+
+        <div class="form-group">
+          <label for="customerPhone">Telefon raqami *</label>
+          <input type="tel" id="customerPhone" required placeholder="+998 90 123 45 67" />
+        </div>
+
+        <div class="form-group">
+          <label for="customerAddress">Yetkazib berish manzili (Andijon shahri) *</label>
+          <input type="text" id="customerAddress" required placeholder="Masalan: Andijon sh., Bobur shoh ko‘chasi, 15-uy" />
+        </div>
+
+        <div class="form-group">
+          <label for="orderNote">Buyurtma izohi (ixtiyoriy)</label>
+          <textarea id="orderNote" rows="2" placeholder="Kuryer uchun qo‘shimcha ma’lumot (domofon kodi, mo‘ljal...)"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>To‘lov usuli *</label>
+          <div class="payment-options">
+            <label class="payment-card">
+              <input type="radio" name="paymentMethod" value="Naqd pul" checked />
+              <div class="payment-card-body">
+                <i class="fa-solid fa-money-bill-wave"></i>
+                <span>Naqd pul</span>
+              </div>
+            </label>
+            <label class="payment-card">
+              <input type="radio" name="paymentMethod" value="Karta orqali (demo)" />
+              <div class="payment-card-body">
+                <i class="fa-regular fa-credit-card"></i>
+                <span>Karta orqali (demo)</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="checkout-summary-box">
+          <div class="cs-row">
+            <span>Tanlangan mahsulotlar:</span>
+            <strong id="checkoutItemCount">0 dona</strong>
+          </div>
+          <div class="cs-row total">
+            <span>To‘lanadigan summa:</span>
+            <strong id="checkoutTotalAmount">0 so‘m</strong>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block btn-lg">
+          <i class="fa-solid fa-circle-check"></i> Buyurtmani tasdiqlash
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Order Success Modal -->
+  <div class="modal-backdrop" id="successModalBackdrop">
+    <div class="modal success-modal" role="dialog" aria-modal="true">
+      <div class="success-icon-wrap">
+        <i class="fa-solid fa-check"></i>
+      </div>
+      <span class="demo-pill">DEMO BUYURTMA TASDIQLANDI</span>
+      <h3>Buyurtmangiz qabul qilindi!</h3>
+      <p id="successOrderSummary">Rahmat! Buyurtmangiz demo rejimda muvaffaqiyatli rasmiylashtirildi.</p>
+      <div class="success-details" id="successDetailsBox"></div>
+      <button type="button" class="btn btn-primary btn-block" id="closeSuccessModalBtn">
+        Bosh sahifaga qaytish
+      </button>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
